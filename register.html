@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Create your CloudLab UG account and access affordable virtual computer laboratories."
+    >
+
+    <title>Register | CloudLab UG</title>
+
+
+    <!-- =================================================
+         GOOGLE FONT
+    ================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =================================================
+         MAIN CSS
+    ================================================== -->
+
+  
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+
+<body class="auth-page">
+
+
+    <!-- =================================================
+         REGISTRATION CONTAINER
+    ================================================== -->
+
+    <main class="auth-container">
+
+
+        <!-- =============================================
+             LEFT BRAND PANEL
+        ============================================== -->
+
+        <section class="auth-brand">
+
+
+            <!-- Logo -->
+
+            <a
+                href="index.html"
+                class="auth-logo"
+            >
+
+                <img
+                    src="assets/logos/cloudlab-logo-white.svg"
+                    alt="CloudLab UG Logo"
+                >
+
+                <span>
+                    CloudLab UG
+                </span>
+
+            </a>
+
+
+            <!-- Heading -->
+
+            <h1>
+
+                Start your
+                <span>CloudLab journey.</span>
+
+            </h1>
+
+
+            <!-- Description -->
+
+            <p>
+
+                Create your account and gain access to
+                affordable virtual computer laboratories,
+                courses and digital learning resources.
+
+            </p>
+
+
+            <!-- Benefits -->
+
+            <ul class="auth-benefits">
+
+                <li>
+
+                    <span>✓</span>
+
+                    Access virtual computer laboratories
+
+                </li>
+
+
+                <li>
+
+                    <span>✓</span>
+
+                    Learn practical computer skills
+
+                </li>
+
+
+                <li>
+
+                    <span>✓</span>
+
+                    Connect with your institution
+
+                </li>
+
+
+                <li>
+
+                    <span>✓</span>
+
+                    Choose flexible access plans
+
+                </li>
+
+            </ul>
+
+
+        </section>
+
+
+        <!-- =============================================
+             REGISTRATION FORM
+        ============================================== -->
+
+        <section class="auth-form-area">
+
+
+            <!-- Form heading -->
+
+            <div class="auth-form-header">
+
+                <h2>
+                    Create your account
+                </h2>
+
+                <p>
+                    Tell us a little about yourself.
+                </p>
+
+            </div>
+
+
+            <!-- Message -->
+
+            <div
+                class="form-message"
+                id="register-message"
+            ></div>
+
+
+            <!-- Registration form -->
+
+            <form
+                class="auth-form"
+                id="register-form"
+            >
+
+
+                <!-- =====================================
+                     FULL NAME
+                ====================================== -->
+
+                <div class="form-group">
+
+                    <label for="full-name">
+                        Full name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+               
+                    <!-- =====================================
+                    EMAIL
+                    ====================================== -->
+
+                <div class="form-group">
+
+                    <label for="register-email">
+                        Email address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="register-email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- =====================================
+                     ACCOUNT TYPE
+                ====================================== -->
+
+                <div class="form-group">
+
+                    <label for="account-type">
+                        Account type
+                    </label>
+
+                    <select
+                        id="account-type"
+                        name="accountType"
+                        required
+                    >
+
+                        <option
+                            value=""
+                            selected
+                            disabled
+                        >
+                            Select account type
+                        </option>
+
+                        <option value="individual">
+                            Individual
+                        </option>
+
+                        <option value="institution">
+                            School / Institution
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- =====================================
+                     INSTITUTION CODE
+                ====================================== -->
+
+                <div
+                    class="form-group"
+                    id="institution-code-group"
+                >
+
+                    <label for="institution-code">
+
+                        Institution code
+                        <span>(if applicable)</span>
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="institution-code"
+                        name="institutionCode"
+                        placeholder="Enter your school code"
+                    >
+
+                </div>
+
+
+                <!-- =====================================
+                     PASSWORD
+                ====================================== -->
+
+                <div class="form-group">
+
+                    <label for="register-password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        name="password"
+                        placeholder="Create a password"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- =====================================
+                     CONFIRM PASSWORD
+                ====================================== -->
+
+                <div class="form-group">
+
+                    <label for="confirm-password">
+                        Confirm password
+                    </label>
+
+                    <div class="password-input-wrapper">
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirmPassword"
+                        placeholder="Confirm your password"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="password-toggle"
+                        data-target="confirm-password"
+                        aria-label="Show password"
+                    >
+                        Show
+                    </button>
+
+</div>
+
+                </div>
+
+
+                <!-- =====================================
+                     TERMS
+                ====================================== -->
+
+                <div class="checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required
+                    >
+
+                    <label for="terms">
+
+                        I agree to the CloudLab UG
+                        terms and conditions.
+
+                    </label>
+
+                </div>
+
+
+                <!-- =====================================
+                     SUBMIT
+                ====================================== -->
+
+                <button
+                    type="submit"
+                    class="auth-submit"
+                >
+
+                    Create Account
+
+                </button>
+
+
+            </form>
+
+
+            <!-- =========================================
+                 LOGIN LINK
+            ========================================== -->
+
+            <div class="auth-footer">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Sign in
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

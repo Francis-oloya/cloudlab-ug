@@ -1,0 +1,1317 @@
+/* =========================================================
+   CLOUDLAB UG
+   RESPONSIVE DESIGN
+   File: css/responsive.css
+========================================================= */
+
+
+/* =========================================================
+   1. LARGE TABLETS / SMALL LAPTOPS
+   Maximum width: 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    /* -----------------------------------------
+       NAVBAR
+    ----------------------------------------- */
+
+    .navbar {
+
+        gap: 18px;
+
+    }
+
+
+    .nav-links {
+
+        gap: 2px;
+
+    }
+
+
+    .nav-links a {
+
+        padding:
+            0 10px;
+
+        font-size:
+            0.85rem;
+
+    }
+
+
+    .nav-actions {
+
+        gap: 6px;
+
+    }
+
+
+    .login-btn {
+
+        padding:
+            0 12px;
+
+    }
+
+
+    .register-btn {
+
+        padding:
+            0 14px;
+
+    }
+
+
+    /* -----------------------------------------
+       HERO
+    ----------------------------------------- */
+
+    .hero-container {
+
+        gap:
+            45px;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size:
+            clamp(
+                2.7rem,
+                5vw,
+                4rem
+            );
+
+    }
+
+
+    /* -----------------------------------------
+       FEATURES
+    ----------------------------------------- */
+
+    .feature-grid {
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(
+                    0,
+                    1fr
+                )
+            );
+
+    }
+
+
+    /* -----------------------------------------
+       SCHOOL SECTION
+    ----------------------------------------- */
+
+    .school-content {
+
+        gap:
+            50px;
+
+    }
+
+
+    /* -----------------------------------------
+       FOOTER
+    ----------------------------------------- */
+
+    .footer-container {
+
+        gap:
+            35px;
+
+    }
+
+}
+
+
+
+/* =========================================================
+   2. TABLETS
+   Maximum width: 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    /* -----------------------------------------
+       NAVBAR
+    ----------------------------------------- */
+
+    .navbar {
+
+        min-height:
+            76px;
+
+    }
+
+
+    .logo img {
+
+        width:
+            54px;
+
+        height:
+            54px;
+
+    }
+
+
+    /* Show hamburger */
+
+    .menu-toggle {
+
+        display:
+            flex;
+
+    }
+
+
+    /* Hide desktop navigation */
+
+    .nav-links {
+
+        position:
+            absolute;
+
+        top:
+            100%;
+
+        left:
+            0;
+
+        width:
+            100%;
+
+        padding:
+            18px 24px 24px;
+
+        display:
+            flex;
+
+        flex-direction:
+            column;
+
+        align-items:
+            stretch;
+
+        gap:
+            4px;
+
+        background:
+            rgba(
+                255,
+                255,
+                255,
+                0.98
+            );
+
+        border-bottom:
+            1px solid
+            var(--border-color);
+
+        box-shadow:
+            var(--shadow-medium);
+
+        opacity:
+            0;
+
+        visibility:
+            hidden;
+
+        transform:
+            translateY(-10px);
+
+        transition:
+            var(--transition);
+
+    }
+
+
+    /* Open mobile navigation */
+
+    .nav-links.active {
+
+        opacity:
+            1;
+
+        visibility:
+            visible;
+
+        transform:
+            translateY(0);
+
+    }
+
+
+    .nav-links a {
+
+        width:
+            100%;
+
+        min-height:
+            46px;
+
+        padding:
+            0 14px;
+
+        justify-content:
+            flex-start;
+
+    }
+
+
+    .nav-links a.active::after {
+
+        display:
+            none;
+
+    }
+
+
+    /* -----------------------------------------
+       NAV ACTIONS
+    ----------------------------------------- */
+
+    .nav-actions {
+
+        margin-left:
+            auto;
+
+    }
+
+
+    .login-btn {
+
+        display:
+            none;
+
+    }
+
+
+    .register-btn {
+
+        min-height:
+            42px;
+
+        padding:
+            0 15px;
+
+    }
+
+
+    /* -----------------------------------------
+       HERO
+    ----------------------------------------- */
+
+    .hero {
+
+        min-height:
+            auto;
+
+    }
+
+
+    .hero-container {
+
+        grid-template-columns:
+            1fr;
+
+        padding:
+            75px 24px 90px;
+
+        gap:
+            60px;
+
+    }
+
+
+    .hero-content {
+
+        max-width:
+            720px;
+
+        margin:
+            0 auto;
+
+        text-align:
+            center;
+
+    }
+
+
+    .hero-content h1 {
+
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+
+    }
+
+
+    .hero-content > p {
+
+        margin-left:
+            auto;
+
+        margin-right:
+            auto;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content:
+            center;
+
+    }
+
+
+    .hero-trust {
+
+        justify-content:
+            center;
+
+    }
+
+
+    .hero-visual {
+
+        width:
+            100%;
+
+    }
+
+
+    .cloud-card {
+
+        max-width:
+            650px;
+
+    }
+
+
+    /* -----------------------------------------
+       SCHOOL SECTION
+    ----------------------------------------- */
+
+    .school-content {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            55px;
+
+    }
+
+
+    .school-text {
+
+        max-width:
+            720px;
+
+        margin:
+            0 auto;
+
+        text-align:
+            center;
+
+    }
+
+
+    .school-text .section-label {
+
+        display:
+            block;
+
+    }
+
+
+    .benefit-list {
+
+        align-items:
+            center;
+
+    }
+
+
+    .school-visual {
+
+        width:
+            100%;
+
+    }
+
+
+    /* -----------------------------------------
+       FOOTER
+    ----------------------------------------- */
+
+    .footer-container {
+
+        grid-template-columns:
+            2fr
+            1fr
+            1fr;
+
+    }
+
+
+    .footer-brand {
+
+        grid-column:
+            1 / -1;
+
+        max-width:
+            600px;
+
+    }
+
+}
+
+
+
+/* =========================================================
+   3. MOBILE DEVICES
+   Maximum width: 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+    /* -----------------------------------------
+       GLOBAL
+    ----------------------------------------- */
+
+    .section-container {
+
+        padding:
+            0 18px;
+
+    }
+
+
+    /* -----------------------------------------
+       NAVBAR
+    ----------------------------------------- */
+
+    .navbar {
+
+        min-height:
+            72px;
+
+        padding:
+            0 18px;
+
+    }
+
+
+    .logo {
+
+        gap:
+            8px;
+
+        font-size:
+            1.15rem;
+
+    }
+
+
+    .logo img {
+
+        width:
+            50px;
+
+        height:
+            50px;
+
+    }
+
+
+    .nav-actions {
+
+        gap:
+            5px;
+
+    }
+
+
+    .register-btn {
+
+        display:
+            none;
+
+    }
+
+
+    /* -----------------------------------------
+       HERO
+    ----------------------------------------- */
+
+    .hero-container {
+
+        padding:
+            60px 18px 75px;
+
+        gap:
+            45px;
+
+    }
+
+
+    .hero-badge {
+
+        max-width:
+            100%;
+
+        text-align:
+            center;
+
+        font-size:
+            0.7rem;
+
+    }
+
+
+    .hero-content h1 {
+
+        margin-bottom:
+            20px;
+
+        font-size:
+            clamp(
+                2.45rem,
+                12vw,
+                3.5rem
+            );
+
+        letter-spacing:
+            -1.7px;
+
+    }
+
+
+    .hero-content > p {
+
+        font-size:
+            0.95rem;
+
+        line-height:
+            1.75;
+
+    }
+
+
+    .hero-buttons {
+
+        width:
+            100%;
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .hero-buttons .primary-btn,
+    .hero-buttons .secondary-btn {
+
+        width:
+            100%;
+
+    }
+
+
+    .hero-trust {
+
+        width:
+            100%;
+
+        justify-content:
+            center;
+
+        gap:
+            20px;
+
+    }
+
+
+    .trust-item {
+
+        min-width:
+            90px;
+
+        text-align:
+            center;
+
+    }
+
+
+    /* -----------------------------------------
+       VIRTUAL LAB VISUAL
+    ----------------------------------------- */
+
+    .cloud-card {
+
+        padding:
+            6px;
+
+        border-radius:
+            17px;
+
+    }
+
+
+    .cloud-card-header {
+
+        height:
+            40px;
+
+        padding:
+            0 10px;
+
+    }
+
+
+    .virtual-screen {
+
+        min-height:
+            330px;
+
+    }
+
+
+    .screen-sidebar {
+
+        width:
+            52px;
+
+        padding:
+            14px 6px;
+
+    }
+
+
+    .sidebar-logo {
+
+        width:
+            32px;
+
+        height:
+            32px;
+
+        margin-bottom:
+            12px;
+
+    }
+
+
+    .sidebar-item {
+
+        width:
+            34px;
+
+        height:
+            34px;
+
+    }
+
+
+    .screen-content {
+
+        padding:
+            18px;
+
+    }
+
+
+    .screen-heading {
+
+        margin-bottom:
+            18px;
+
+    }
+
+
+    .screen-heading h3 {
+
+        font-size:
+            1rem;
+
+    }
+
+
+    .lab-box {
+
+        min-height:
+            100px;
+
+        padding:
+            13px;
+
+    }
+
+
+    .lab-box > span {
+
+        font-size:
+            1.1rem;
+
+    }
+
+
+    .lab-box strong {
+
+        font-size:
+            0.68rem;
+
+    }
+
+
+    /* -----------------------------------------
+       SECTION HEADINGS
+    ----------------------------------------- */
+
+    .section-heading {
+
+        margin-bottom:
+            40px;
+
+    }
+
+
+    .section-heading h2 {
+
+        font-size:
+            2rem;
+
+    }
+
+
+    .section-heading p {
+
+        font-size:
+            0.9rem;
+
+    }
+
+
+    /* -----------------------------------------
+       FEATURES
+    ----------------------------------------- */
+
+    .features {
+
+        padding:
+            80px 0;
+
+    }
+
+
+    .feature-grid {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            16px;
+
+    }
+
+
+    .feature-card {
+
+        padding:
+            26px 22px;
+
+    }
+
+
+    /* -----------------------------------------
+       HOW IT WORKS
+    ----------------------------------------- */
+
+    .how-it-works {
+
+        padding:
+            80px 0;
+
+    }
+
+
+    .steps-grid {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            16px;
+
+    }
+
+
+    .step-card {
+
+        padding:
+            28px 24px;
+
+    }
+
+
+    /* -----------------------------------------
+       SCHOOLS
+    ----------------------------------------- */
+
+    .schools {
+
+        padding:
+            80px 0;
+
+    }
+
+
+    .school-text h2 {
+
+        font-size:
+            2rem;
+
+    }
+
+
+    .school-text > p {
+
+        font-size:
+            0.92rem;
+
+    }
+
+
+    .school-dashboard {
+
+        padding:
+            18px;
+
+        border-radius:
+            18px;
+
+    }
+
+
+    .dashboard-stat-grid {
+
+        gap:
+            10px;
+
+    }
+
+
+    .dashboard-stat {
+
+        padding:
+            16px;
+
+    }
+
+
+    .dashboard-stat strong {
+
+        font-size:
+            1.25rem;
+
+    }
+
+
+    /* -----------------------------------------
+       INDIVIDUAL ACCESS
+    ----------------------------------------- */
+
+    .individual-access {
+
+        padding:
+            80px 0;
+
+    }
+
+
+    .access-grid {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            16px;
+
+    }
+
+
+    .access-card {
+
+        padding:
+            28px 24px;
+
+    }
+
+
+    /* -----------------------------------------
+       CTA
+    ----------------------------------------- */
+
+    .cta {
+
+        padding:
+            80px 0;
+
+    }
+
+
+    .cta h2 {
+
+        font-size:
+            2.15rem;
+
+    }
+
+
+    .cta p {
+
+        font-size:
+            0.9rem;
+
+    }
+
+
+    .cta-buttons {
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .cta-buttons .primary-btn,
+    .cta-buttons .secondary-btn {
+
+        width:
+            100%;
+
+    }
+
+
+    /* -----------------------------------------
+       FOOTER
+    ----------------------------------------- */
+
+    .footer-container {
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(
+                    0,
+                    1fr
+                )
+            );
+
+        gap:
+            35px 25px;
+
+        padding:
+            60px 18px 40px;
+
+    }
+
+
+    .footer-brand {
+
+        grid-column:
+            1 / -1;
+
+    }
+
+
+    .footer-bottom {
+
+        padding:
+            18px;
+
+    }
+
+}
+
+
+
+/* =========================================================
+   4. SMALL MOBILE PHONES
+   Maximum width: 450px
+========================================================= */
+
+@media (max-width: 450px) {
+
+    /* -----------------------------------------
+       NAVBAR
+    ----------------------------------------- */
+
+    .navbar {
+
+        padding:
+            0 14px;
+
+    }
+
+
+    .logo {
+
+        font-size:
+            1rem;
+
+    }
+
+
+    .logo img {
+
+        width:
+            46px;
+
+        height:
+            46px;
+
+    }
+
+
+    .menu-toggle {
+
+        width:
+            40px;
+
+        height:
+            40px;
+
+    }
+
+
+    /* -----------------------------------------
+       HERO
+    ----------------------------------------- */
+
+    .hero-container {
+
+        padding:
+            50px 14px 65px;
+
+    }
+
+
+    .hero-badge {
+
+        padding:
+            7px 10px;
+
+        font-size:
+            0.63rem;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size:
+            2.35rem;
+
+    }
+
+
+    .hero-content > p {
+
+        font-size:
+            0.88rem;
+
+    }
+
+
+    /* -----------------------------------------
+       HERO LAB SCREEN
+    ----------------------------------------- */
+
+    .virtual-screen {
+
+        min-height:
+            290px;
+
+    }
+
+
+    .screen-sidebar {
+
+        width:
+            45px;
+
+    }
+
+
+    .sidebar-logo {
+
+        width:
+            28px;
+
+        height:
+            28px;
+
+        font-size:
+            0.6rem;
+
+    }
+
+
+    .sidebar-item {
+
+        width:
+            30px;
+
+        height:
+            30px;
+
+        font-size:
+            0.8rem;
+
+    }
+
+
+    .screen-content {
+
+        padding:
+            14px;
+
+    }
+
+
+    .screen-heading small {
+
+        font-size:
+            0.52rem;
+
+    }
+
+
+    .screen-heading h3 {
+
+        font-size:
+            0.85rem;
+
+    }
+
+
+    .user-circle {
+
+        width:
+            32px;
+
+        height:
+            32px;
+
+    }
+
+
+    .lab-grid {
+
+        gap:
+            8px;
+
+    }
+
+
+    .lab-box {
+
+        min-height:
+            90px;
+
+        padding:
+            10px;
+
+    }
+
+
+    .lab-box > span {
+
+        font-size:
+            0.95rem;
+
+    }
+
+
+    .lab-box strong {
+
+        font-size:
+            0.58rem;
+
+    }
+
+
+    .lab-box small {
+
+        font-size:
+            0.55rem;
+
+    }
+
+
+    /* -----------------------------------------
+       SECTION HEADINGS
+    ----------------------------------------- */
+
+    .section-heading h2 {
+
+        font-size:
+            1.8rem;
+
+    }
+
+
+    /* -----------------------------------------
+       SCHOOL DASHBOARD
+    ----------------------------------------- */
+
+    .dashboard-stat-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    /* -----------------------------------------
+       FOOTER
+    ----------------------------------------- */
+
+    .footer-container {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .footer-brand {
+
+        grid-column:
+            auto;
+
+    }
+
+
+    .footer-column {
+
+        width:
+            100%;
+
+    }
+
+}

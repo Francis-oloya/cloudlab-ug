@@ -1,0 +1,491 @@
+
+
+/* =========================================================
+   CLOUDLAB UG
+   MAIN CSS IMPORT FILE
+========================================================= */
+
+@import url("navbar.css");
+@import url("hero.css");
+@import url("sections.css");
+@import url("footer.css");
+@import url("auth.css");
+@import url("responsive.css");
+
+
+/* =========================================================
+   GLOBAL WEBSITE STYLES
+========================================================= */
+
+
+
+:root {
+
+    /* Brand Colors */
+    --primary-color: #0b3d91;
+    --primary-dark: #082c6b;
+    --primary-light: #2563eb;
+
+    --secondary-color: #38bdf8;
+
+    /* Background Colors */
+    --background-color: #ffffff;
+    --background-light: #f5f9ff;
+    --background-dark: #071a35;
+
+    /* Text Colors */
+    --text-dark: #10233f;
+    --text-medium: #52657d;
+    --text-light: #718096;
+    --text-white: #ffffff;
+
+    /* Borders */
+    --border-color: #e2e8f0;
+
+    /* Status */
+    --success-color: #16a34a;
+
+    /* Shadows */
+    --shadow-small:
+        0 4px 12px rgba(15, 35, 65, 0.08);
+
+    --shadow-medium:
+        0 10px 30px rgba(15, 35, 65, 0.12);
+
+    --shadow-large:
+        0 20px 50px rgba(15, 35, 65, 0.16);
+
+    /* Border Radius */
+    --radius-small: 8px;
+    --radius-medium: 14px;
+    --radius-large: 24px;
+
+    /* Container */
+    --container-width: 1200px;
+
+    /* Transitions */
+    --transition:
+        all 0.3s ease;
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HTML & BODY
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family:
+        "Inter",
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background-color:
+        var(--background-color);
+
+    color:
+        var(--text-dark);
+
+    line-height:
+        1.6;
+
+    overflow-x:
+        hidden;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================================
+   LISTS
+========================================================= */
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* =========================================================
+   BUTTONS / FORM ELEMENTS
+========================================================= */
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.section-container {
+
+    width: 100%;
+
+    max-width:
+        var(--container-width);
+
+    margin:
+        0 auto;
+
+    padding:
+        0 24px;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+section {
+    position: relative;
+}
+
+
+/* =========================================================
+   GLOBAL SECTION HEADING
+========================================================= */
+
+.section-heading {
+
+    max-width: 720px;
+
+    margin:
+        0 auto 60px;
+
+    text-align: center;
+}
+
+
+.section-label {
+
+    display: inline-block;
+
+    margin-bottom: 14px;
+
+    color:
+        var(--primary-color);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+
+.section-heading h2 {
+
+    margin-bottom: 18px;
+
+    color:
+        var(--text-dark);
+
+    font-size: clamp(
+        2rem,
+        4vw,
+        3rem
+    );
+
+    line-height: 1.15;
+
+    font-weight: 800;
+}
+
+
+.section-heading h2 span {
+    color: var(--primary-light);
+}
+
+
+.section-heading p {
+
+    color:
+        var(--text-medium);
+
+    font-size: 1rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.primary-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 50px;
+
+    padding:
+        0 24px;
+
+    border-radius:
+        var(--radius-small);
+
+    background:
+        var(--primary-color);
+
+    color:
+        var(--text-white);
+
+    font-size: 0.95rem;
+
+    font-weight: 700;
+
+    transition:
+        var(--transition);
+
+    box-shadow:
+        0 8px 20px
+        rgba(11, 61, 145, 0.2);
+}
+
+
+.primary-btn:hover {
+
+    background:
+        var(--primary-dark);
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 12px 25px
+        rgba(11, 61, 145, 0.25);
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.secondary-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 50px;
+
+    padding:
+        0 24px;
+
+    border:
+        1.5px solid var(--border-color);
+
+    border-radius:
+        var(--radius-small);
+
+    background:
+        var(--background-color);
+
+    color:
+        var(--primary-color);
+
+    font-size: 0.95rem;
+
+    font-weight: 700;
+
+    transition:
+        var(--transition);
+}
+
+
+.secondary-btn:hover {
+
+    border-color:
+        var(--primary-color);
+
+    background:
+        var(--background-light);
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================================================
+   GENERIC CARD
+========================================================= */
+
+.card {
+
+    background:
+        var(--background-color);
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius:
+        var(--radius-medium);
+
+    box-shadow:
+        var(--shadow-small);
+
+    transition:
+        var(--transition);
+}
+
+
+.card:hover {
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        var(--shadow-medium);
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+
+    outline:
+        3px solid var(--secondary-color);
+
+    outline-offset:
+        3px;
+}
+
+
+/* =========================================================
+   TEXT SELECTION
+========================================================= */
+
+::selection {
+
+    background:
+        var(--primary-color);
+
+    color:
+        var(--text-white);
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: #eef3f8;
+}
+
+
+::-webkit-scrollbar-thumb {
+
+    background:
+        var(--primary-color);
+
+    border-radius:
+        10px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+    background:
+        var(--primary-dark);
+}
+
+
+/* =========================================================
+   UTILITY CLASSES
+========================================================= */
+
+.text-center {
+    text-align: center;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+.no-scroll {
+    overflow: hidden;
+}
+
+
+/* Controls
+
+Colors
+Typography
+Buttons
+Containers
+Cards
+Spacing foundation
+Accessibility
+Scrollbar
+Global reset */
+
+
+
+
+
+
+
+
+
+

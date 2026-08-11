@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Login to your CloudLab UG account and access virtual computer laboratories."
+    >
+
+    <title>Login | CloudLab UG</title>
+
+
+    <!-- =================================================
+         GOOGLE FONT
+    ================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =================================================
+         MAIN CSS
+    ================================================== -->
+
+    
+
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/styles.css">
+    
+
+</head>
+
+
+<body class="auth-page">
+
+
+    <!-- =================================================
+         AUTHENTICATION CONTAINER
+    ================================================== -->
+
+    <main class="auth-container">
+
+
+        <!-- =============================================
+             LEFT BRAND PANEL
+        ============================================== -->
+
+        <section class="auth-brand">
+
+
+            <!-- Logo -->
+
+            <a
+                href="index.html"
+                class="auth-logo"
+            >
+
+                <img
+                    src="assets/logos/cloudlab-logo-white.svg"
+                    alt="CloudLab UG Logo"
+                >
+
+                <span>
+                    CloudLab UG
+                </span>
+
+            </a>
+
+
+            <!-- Heading -->
+
+            <h1>
+
+                Welcome back to
+                <span>CloudLab.</span>
+
+            </h1>
+
+
+            <!-- Description -->
+
+            <p>
+
+                Sign in to access your virtual computer
+                laboratories, courses and learning resources
+                from anywhere.
+
+            </p>
+
+
+            <!-- Benefits -->
+
+            <ul class="auth-benefits">
+
+                <li>
+
+                    <span>✓</span>
+
+                    Access virtual computer labs
+
+                </li>
+
+
+                <li>
+
+                    <span>✓</span>
+
+                    Continue your learning
+
+                </li>
+
+
+                <li>
+
+                    <span>✓</span>
+
+                    Access your school resources
+
+                </li>
+
+
+                <li>
+
+                    <span>✓</span>
+
+                    Learn from anywhere
+
+                </li>
+
+            </ul>
+
+
+        </section>
+
+
+        <!-- =============================================
+             LOGIN FORM
+        ============================================== -->
+
+        <section class="auth-form-area">
+
+
+            <!-- Form heading -->
+
+            <div class="auth-form-header">
+
+                <h2>
+                    Sign in
+                </h2>
+
+                <p>
+                    Enter your account details to continue.
+                </p>
+
+            </div>
+
+
+            <!-- Error / Success Message -->
+
+            <div
+                class="form-message"
+                id="login-message"
+            ></div>
+
+
+            <!-- Login form -->
+
+            <form
+                class="auth-form"
+                id="login-form"
+            >
+
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label for="login-email">
+                        Email address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="login-email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Password -->
+
+                <div class="form-group">
+
+                    <div class="password-row">
+
+                        <label for="login-password">
+                            Password
+                        </label>
+
+                        <a href="forgot-password.html">
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+
+                   <div class="password-input-wrapper">
+
+            <input
+                type="password"
+                id="login-password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+            >
+
+            <button
+                type="button"
+                class="password-toggle"
+                data-target="login-password"
+                aria-label="Show password"
+            >
+                Show
+            </button>
+
+</div>
+
+                </div>
+
+
+                <!-- Remember me -->
+
+                <div class="checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="remember-me"
+                        name="remember"
+                    >
+
+                    <label for="remember-me">
+
+                        Keep me signed in
+
+                    </label>
+
+                </div>
+
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="auth-submit"
+                >
+
+                    Sign In
+
+                </button>
+
+
+            </form>
+
+
+            <!-- Register -->
+
+            <div class="auth-footer">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Create an account
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

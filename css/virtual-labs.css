@@ -1,0 +1,1532 @@
+
+/* =========================================================
+   CLOUDLAB UG
+   VIRTUAL LABS STYLESHEET
+   File: css/virtual-labs.css
+========================================================= */
+
+
+/* =========================================================
+   1. VIRTUAL LAB GLOBAL SETTINGS
+========================================================= */
+
+.virtual-lab-hero,
+.lab-use-section,
+.lab-selector-section,
+.how-labs-work,
+.virtual-lab-cta {
+
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   2. CONSISTENT CONTAINER
+========================================================= */
+
+.virtual-lab-hero .container,
+.lab-use-section .container,
+.lab-selector-section .container,
+.how-labs-work .container,
+.virtual-lab-cta .container {
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-left: 24px;
+    padding-right: 24px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   3. HERO SECTION
+========================================================= */
+
+.virtual-lab-hero {
+
+    padding-top: 90px;
+    padding-bottom: 90px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7fbff 0%,
+            #ffffff 55%,
+            #eef7ff 100%
+        );
+
+    overflow: hidden;
+}
+
+
+/* HERO CONTENT */
+
+.virtual-lab-hero-content {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+
+/* HERO TEXT */
+
+.virtual-lab-hero-text {
+
+    width: 100%;
+
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
+}
+
+
+/* SECTION LABEL */
+
+.virtual-lab-hero .section-label {
+
+    display: inline-block;
+
+    margin-bottom: 18px;
+}
+
+
+/* HERO HEADING */
+
+.virtual-lab-hero h1 {
+
+    margin: 0 0 22px;
+
+    font-size: clamp(
+        2.5rem,
+        5vw,
+        4.2rem
+    );
+
+    line-height: 1.08;
+
+    letter-spacing: -1.8px;
+
+    color: var(--text-dark);
+}
+
+
+.virtual-lab-hero h1 span {
+
+    display: block;
+
+    color: var(--primary-color);
+}
+
+
+/* HERO PARAGRAPH */
+
+.virtual-lab-hero-text > p {
+
+    max-width: 570px;
+
+    margin: 0 0 30px;
+
+    color: var(--text-medium);
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+}
+
+
+/* HERO BUTTONS */
+
+.virtual-lab-hero-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 14px;
+}
+
+
+/* =========================================================
+   4. VIRTUAL COMPUTER PREVIEW
+========================================================= */
+
+.virtual-computer-preview {
+
+    width: 100%;
+
+    max-width: 560px;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
+}
+
+
+.computer-window {
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 18px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 25px 60px
+        rgba(11, 61, 145, 0.12);
+
+    box-sizing: border-box;
+}
+
+
+/* WINDOW HEADER */
+
+.window-header {
+
+    min-height: 52px;
+
+    padding:
+        0 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    border-bottom:
+        1px solid var(--border-color);
+
+    color: var(--text-medium);
+
+    font-size: 0.85rem;
+
+    font-weight: 600;
+
+    box-sizing: border-box;
+}
+
+
+/* WINDOW DOTS */
+
+.window-dots {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+}
+
+
+.window-dots span {
+
+    width: 9px;
+    height: 9px;
+
+    display: block;
+
+    border-radius: 50%;
+
+    background: #cbd5e1;
+}
+
+
+/* COMPUTER SCREEN */
+
+.computer-screen {
+
+    min-height: 330px;
+
+    padding: 50px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #f8fbff,
+            #eef6ff
+        );
+
+    box-sizing: border-box;
+}
+
+
+.screen-icon {
+
+    width: 76px;
+    height: 76px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #ffffff;
+
+    font-size: 2.4rem;
+
+    box-shadow:
+        0 12px 30px
+        rgba(11, 61, 145, 0.10);
+}
+
+
+.computer-screen h3 {
+
+    margin: 0 0 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.35rem;
+}
+
+
+.computer-screen p {
+
+    max-width: 360px;
+
+    margin: 0 0 20px;
+
+    color: var(--text-medium);
+
+    line-height: 1.7;
+}
+
+
+/* STATUS */
+
+.screen-status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding:
+        8px 14px;
+
+    border-radius: 999px;
+
+    background: #ffffff;
+
+    color: #287a4d;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.05);
+}
+
+
+.status-dot {
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #38a169;
+}
+
+
+/* =========================================================
+   5. SECTION HEADING
+========================================================= */
+
+.lab-use-section .section-heading,
+.lab-selector-section .section-heading,
+.how-labs-work .section-heading {
+
+    width: 100%;
+
+    max-width: 800px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+
+.section-heading .section-label {
+
+    display: inline-block;
+
+    margin-bottom: 12px;
+}
+
+
+.section-heading h2 {
+
+    margin: 0 0 16px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(
+        2rem,
+        4vw,
+        2.8rem
+    );
+
+    line-height: 1.15;
+
+    letter-spacing: -0.8px;
+}
+
+
+.section-heading p {
+
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    color: var(--text-medium);
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   6. WHAT CAN YOU DO SECTION
+========================================================= */
+
+.lab-use-section {
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    background: #ffffff;
+}
+
+
+/* CATEGORY GRID */
+
+.lab-category-grid {
+
+    width: 100%;
+
+    margin-top: 55px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 24px;
+
+    box-sizing: border-box;
+}
+
+
+/* CATEGORY CARD */
+
+.lab-category-card {
+
+    min-width: 0;
+
+    padding: 28px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 8px 25px
+        rgba(11, 61, 145, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+
+    box-sizing: border-box;
+}
+
+
+.lab-category-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color:
+        var(--primary-light);
+
+    box-shadow:
+        0 18px 40px
+        rgba(11, 61, 145, 0.10);
+}
+
+
+/* CATEGORY ICON */
+
+.lab-category-icon {
+
+    width: 52px;
+    height: 52px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: var(--background-light);
+
+    font-size: 1.55rem;
+}
+
+
+/* CATEGORY TITLE */
+
+.lab-category-card h3 {
+
+    margin: 0 0 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.1rem;
+
+    line-height: 1.35;
+}
+
+
+/* CATEGORY DESCRIPTION */
+
+.lab-category-card p {
+
+    margin: 0;
+
+    color: var(--text-medium);
+
+    font-size: 0.92rem;
+
+    line-height: 1.7;
+
+    flex-grow: 1;
+}
+
+
+/* CATEGORY LINK */
+
+.lab-category-card a {
+
+    margin-top: 20px;
+
+    color: var(--primary-color);
+
+    font-size: 0.9rem;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+.lab-category-card a:hover {
+
+    color: var(--primary-dark);
+
+}
+
+
+/* =========================================================
+   7. LAB SELECTOR SECTION
+========================================================= */
+
+.lab-selector-section {
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    background:
+        #f7fbff;
+}
+
+
+/* SELECTOR CARD */
+
+.lab-selector-card {
+
+    width: 100%;
+
+    margin-top: 55px;
+
+    padding: 45px;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 20px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 20px 50px
+        rgba(11, 61, 145, 0.07);
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   8. SELECTOR STEP
+========================================================= */
+
+.selector-step {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+
+.step-number {
+
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background:
+        var(--background-light);
+
+    color:
+        var(--primary-color);
+
+    font-size: 0.82rem;
+
+    font-weight: 800;
+}
+
+
+.selector-step h3 {
+
+    margin: 0 0 6px;
+
+    color: var(--text-dark);
+
+    font-size: 1.1rem;
+}
+
+
+.selector-step p {
+
+    margin: 0;
+
+    color: var(--text-medium);
+
+    font-size: 0.9rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   9. DEPARTMENT GRID
+========================================================= */
+
+.department-grid {
+
+    width: 100%;
+
+    margin-bottom: 50px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+
+    box-sizing: border-box;
+}
+
+
+/* DEPARTMENT BUTTON */
+
+.department-option {
+
+    min-width: 0;
+
+    min-height: 70px;
+
+    padding:
+        14px 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: var(--text-dark);
+
+    font-family: inherit;
+
+    font-size: 0.9rem;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+
+    box-sizing: border-box;
+}
+
+
+.department-option:hover {
+
+    transform: translateY(-2px);
+
+    border-color:
+        var(--primary-light);
+
+    background:
+        var(--background-light);
+}
+
+
+.department-option.selected {
+
+    border-color:
+        var(--primary-color);
+
+    background:
+        var(--background-light);
+
+    color:
+        var(--primary-color);
+
+    box-shadow:
+        0 0 0 2px
+        rgba(11, 61, 145, 0.08);
+}
+
+
+/* =========================================================
+   10. SOFTWARE SELECTOR
+========================================================= */
+
+.software-selector {
+
+    width: 100%;
+
+    margin-bottom: 50px;
+}
+
+
+.software-selector select {
+
+    width: 100%;
+
+    min-height: 54px;
+
+    padding:
+        0 16px;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: var(--text-dark);
+
+    font-family: inherit;
+
+    font-size: 0.95rem;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.software-selector select:focus {
+
+    border-color:
+        var(--primary-color);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(11, 61, 145, 0.08);
+}
+
+
+/* =========================================================
+   11. DURATION GRID
+========================================================= */
+
+.duration-grid {
+
+    width: 100%;
+
+    margin-bottom: 50px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+/* DURATION BUTTON */
+
+.duration-option {
+
+    min-height: 105px;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    color: var(--text-dark);
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+
+    box-sizing: border-box;
+}
+
+
+.duration-option:hover {
+
+    transform: translateY(-2px);
+
+    border-color:
+        var(--primary-light);
+
+    background:
+        var(--background-light);
+}
+
+
+.duration-option strong {
+
+    color:
+        var(--text-dark);
+
+    font-size: 1rem;
+}
+
+
+.duration-option span {
+
+    color:
+        var(--text-medium);
+
+    font-size: 0.85rem;
+}
+
+
+.duration-option.selected {
+
+    border-color:
+        var(--primary-color);
+
+    background:
+        var(--background-light);
+
+    box-shadow:
+        0 0 0 2px
+        rgba(11, 61, 145, 0.08);
+}
+
+
+.duration-option.selected strong {
+
+    color:
+        var(--primary-color);
+}
+
+
+/* =========================================================
+   12. LAB LAUNCH
+========================================================= */
+
+.lab-launch {
+
+    width: 100%;
+
+    padding-top: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    border-top:
+        1px solid var(--border-color);
+
+    box-sizing: border-box;
+}
+
+
+.lab-launch h3 {
+
+    margin: 0 0 7px;
+
+    color: var(--text-dark);
+
+    font-size: 1.15rem;
+}
+
+
+.lab-launch p {
+
+    max-width: 620px;
+
+    margin: 0;
+
+    color: var(--text-medium);
+
+    font-size: 0.9rem;
+
+    line-height: 1.65;
+}
+
+
+.lab-launch .primary-btn {
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   13. LAB PROCESS SECTION
+========================================================= */
+
+.how-labs-work {
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    background: #ffffff;
+}
+
+
+/* PROCESS GRID */
+
+.lab-process-grid {
+
+    width: 100%;
+
+    margin-top: 55px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+
+/* PROCESS CARD */
+
+.process-card {
+
+    padding: 30px;
+
+    border:
+        1px solid var(--border-color);
+
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 8px 25px
+        rgba(11, 61, 145, 0.04);
+
+    box-sizing: border-box;
+}
+
+
+.process-card > span {
+
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color:
+        var(--primary-color);
+
+    font-size: 0.85rem;
+
+    font-weight: 800;
+}
+
+
+.process-card h3 {
+
+    margin: 0 0 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.15rem;
+}
+
+
+.process-card p {
+
+    margin: 0;
+
+    color: var(--text-medium);
+
+    font-size: 0.9rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   14. CTA SECTION
+========================================================= */
+
+.virtual-lab-cta {
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    background:
+        var(--primary-color);
+
+    color: #ffffff;
+}
+
+
+.virtual-lab-cta-content {
+
+    max-width: 780px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    text-align: center;
+}
+
+
+.virtual-lab-cta .section-label {
+
+    color: #ffffff;
+
+    opacity: 0.85;
+}
+
+
+.virtual-lab-cta h2 {
+
+    margin: 15px 0 18px;
+
+    color: #ffffff;
+
+    font-size: clamp(
+        2rem,
+        4vw,
+        3rem
+    );
+
+    line-height: 1.15;
+
+    letter-spacing: -0.8px;
+}
+
+
+.virtual-lab-cta p {
+
+    max-width: 650px;
+
+    margin: 0 auto 30px;
+
+    color: rgba(
+        255,
+        255,
+        255,
+        0.85
+    );
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   15. CTA BUTTON
+========================================================= */
+
+.virtual-lab-cta .primary-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* =========================================================
+   16. LAB MESSAGE
+========================================================= */
+
+#lab-message {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding:
+        14px 18px;
+
+    border:
+        1px solid var(--primary-light);
+
+    border-radius: 10px;
+
+    background:
+        var(--background-light);
+
+    color:
+        var(--primary-color);
+
+    font-size: 0.9rem;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   17. TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+
+    .virtual-lab-hero-content {
+
+        grid-template-columns:
+            1fr;
+
+        gap: 50px;
+
+        text-align: center;
+    }
+
+
+    .virtual-lab-hero-text {
+
+        max-width: 760px;
+    }
+
+
+    .virtual-lab-hero-text > p {
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    .virtual-lab-hero-actions {
+
+        justify-content: center;
+    }
+
+
+    .virtual-computer-preview {
+
+        max-width: 650px;
+    }
+
+
+    .lab-category-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .department-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .lab-process-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   18. MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+
+    /* CONTAINER */
+
+    .virtual-lab-hero .container,
+    .lab-use-section .container,
+    .lab-selector-section .container,
+    .how-labs-work .container,
+    .virtual-lab-cta .container {
+
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+
+    /* HERO */
+
+    .virtual-lab-hero {
+
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+
+    .virtual-lab-hero h1 {
+
+        font-size: 2.35rem;
+
+        letter-spacing: -1px;
+    }
+
+
+    .virtual-lab-hero-text > p {
+
+        font-size: 0.95rem;
+
+        line-height: 1.7;
+    }
+
+
+    .virtual-lab-hero-actions {
+
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .virtual-lab-hero-actions .primary-btn,
+    .virtual-lab-hero-actions .secondary-btn {
+
+        width: 100%;
+
+        box-sizing: border-box;
+
+        text-align: center;
+    }
+
+
+    /* COMPUTER */
+
+    .computer-screen {
+
+        min-height: 280px;
+
+        padding: 40px 20px;
+    }
+
+
+    /* SECTIONS */
+
+    .lab-use-section,
+    .lab-selector-section,
+    .how-labs-work,
+    .virtual-lab-cta {
+
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 2rem;
+    }
+
+
+    /* CATEGORY */
+
+    .lab-category-grid {
+
+        grid-template-columns: 1fr;
+
+        margin-top: 40px;
+    }
+
+
+    /* SELECTOR */
+
+    .lab-selector-card {
+
+        margin-top: 40px;
+
+        padding: 25px 20px;
+
+        border-radius: 16px;
+    }
+
+
+    .department-grid {
+
+        grid-template-columns: 1fr;
+
+        margin-bottom: 40px;
+    }
+
+
+    .department-option {
+
+        justify-content: flex-start;
+
+        padding-left: 20px;
+    }
+
+
+    .software-selector {
+
+        margin-bottom: 40px;
+    }
+
+
+    /* DURATION */
+
+    .duration-grid {
+
+        grid-template-columns: 1fr;
+
+        margin-bottom: 40px;
+    }
+
+
+    /* LAUNCH */
+
+    .lab-launch {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        text-align: center;
+
+        gap: 20px;
+    }
+
+
+    .lab-launch p {
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    .lab-launch .primary-btn {
+
+        width: 100%;
+
+        box-sizing: border-box;
+
+        text-align: center;
+    }
+
+
+    /* PROCESS */
+
+    .lab-process-grid {
+
+        grid-template-columns: 1fr;
+
+        margin-top: 40px;
+    }
+
+
+    /* CTA */
+
+    .virtual-lab-cta h2 {
+
+        font-size: 2rem;
+    }
+
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+
+    .virtual-lab-hero h1 {
+
+        font-size: 2rem;
+    }
+
+
+    .computer-screen {
+
+        min-height: 250px;
+    }
+
+
+    .screen-icon {
+
+        width: 64px;
+        height: 64px;
+
+        font-size: 2rem;
+    }
+
+
+    .lab-category-card {
+
+        padding: 22px;
+    }
+
+
+    .lab-selector-card {
+
+        padding: 22px 16px;
+    }
+
+
+    .selector-step {
+
+        gap: 12px;
+    }
+
+
+    .step-number {
+
+        width: 36px;
+        height: 36px;
+
+        border-radius: 10px;
+
+        font-size: 0.75rem;
+    }
+
+}
+

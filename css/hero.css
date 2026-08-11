@@ -1,0 +1,928 @@
+/* =========================================================
+   CLOUDLAB UG
+   HERO SECTION
+   File: css/hero.css
+========================================================= */
+
+
+/* =========================================================
+   1. HERO SECTION
+========================================================= */
+
+.hero {
+
+    position: relative;
+
+    min-height: 680px;
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7fbff 0%,
+            #eef6ff 50%,
+            #ffffff 100%
+        );
+
+}
+
+
+/* =========================================================
+   2. HERO BACKGROUND EFFECT
+========================================================= */
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    top: -220px;
+
+    right: -150px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(37, 99, 235, 0.08);
+
+    filter:
+        blur(5px);
+
+}
+
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+
+    height: 350px;
+
+    bottom: -180px;
+
+    left: -120px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(56, 189, 248, 0.08);
+
+}
+
+
+/* =========================================================
+   3. HERO CONTAINER
+========================================================= */
+
+.hero-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width:
+        var(--container-width);
+
+    margin:
+        0 auto;
+
+    padding:
+        80px 24px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.05fr)
+        minmax(0, 0.95fr);
+
+    align-items: center;
+
+    gap: 70px;
+
+}
+
+
+/* =========================================================
+   4. HERO CONTENT
+========================================================= */
+
+.hero-content {
+
+    max-width:
+        650px;
+
+    animation:
+        slideUp 0.8s ease both;
+
+}
+
+
+/* =========================================================
+   5. HERO BADGE
+========================================================= */
+
+.hero-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    padding:
+        8px 14px;
+
+    border:
+        1px solid rgba(
+            37,
+            99,
+            235,
+            0.15
+        );
+
+    border-radius:
+        999px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.75
+        );
+
+    color:
+        var(--primary-color);
+
+    font-size:
+        0.78rem;
+
+    font-weight:
+        700;
+
+    box-shadow:
+        0 4px 15px
+        rgba(
+            15,
+            35,
+            65,
+            0.05
+        );
+
+}
+
+
+/* =========================================================
+   6. HERO HEADING
+========================================================= */
+
+.hero-content h1 {
+
+    max-width:
+        650px;
+
+    margin-bottom:
+        24px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        clamp(
+            3rem,
+            5.5vw,
+            5rem
+        );
+
+    line-height:
+        1.02;
+
+    letter-spacing:
+        -2.5px;
+
+    font-weight:
+        800;
+
+}
+
+
+.hero-content h1 span {
+
+    display: block;
+
+    color:
+        var(--primary-light);
+
+}
+
+
+/* =========================================================
+   7. HERO DESCRIPTION
+========================================================= */
+
+.hero-content > p {
+
+    max-width:
+        590px;
+
+    margin-bottom:
+        32px;
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        1.08rem;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   8. HERO BUTTONS
+========================================================= */
+
+.hero-buttons {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        14px;
+
+    margin-bottom:
+        38px;
+
+    flex-wrap:
+        wrap;
+
+}
+
+
+.hero-buttons .primary-btn,
+.hero-buttons .secondary-btn {
+
+    min-height:
+        52px;
+
+    padding:
+        0 25px;
+
+}
+
+
+/* =========================================================
+   9. HERO TRUST ITEMS
+========================================================= */
+
+.hero-trust {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        28px;
+
+}
+
+
+.trust-item {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        2px;
+
+}
+
+
+.trust-item strong {
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        0.9rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.trust-item span {
+
+    color:
+        var(--text-light);
+
+    font-size:
+        0.78rem;
+
+}
+
+
+/* =========================================================
+   10. HERO VISUAL
+========================================================= */
+
+.hero-visual {
+
+    position:
+        relative;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    animation:
+        slideRight 0.9s ease 0.15s both;
+
+}
+
+
+/* =========================================================
+   11. CLOUD CARD
+========================================================= */
+
+.cloud-card {
+
+    position:
+        relative;
+
+    width:
+        100%;
+
+    max-width:
+        530px;
+
+    padding:
+        10px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.8
+        );
+
+    border-radius:
+        22px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.78
+        );
+
+    box-shadow:
+        var(--shadow-large);
+
+    backdrop-filter:
+        blur(15px);
+
+    -webkit-backdrop-filter:
+        blur(15px);
+
+}
+
+
+/* =========================================================
+   12. CLOUD CARD HEADER
+========================================================= */
+
+.cloud-card-header {
+
+    height:
+        48px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    padding:
+        0 14px;
+
+}
+
+
+.window-controls {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        6px;
+
+}
+
+
+.window-controls span {
+
+    width:
+        9px;
+
+    height:
+        9px;
+
+    border-radius:
+        50%;
+
+    background:
+        #cbd5e1;
+
+}
+
+
+.cloud-status {
+
+    color:
+        var(--success-color);
+
+    font-size:
+        0.72rem;
+
+    font-weight:
+        700;
+
+}
+
+
+/* =========================================================
+   13. VIRTUAL SCREEN
+========================================================= */
+
+.virtual-screen {
+
+    min-height:
+        400px;
+
+    display:
+        flex;
+
+    overflow:
+        hidden;
+
+    border-radius:
+        15px;
+
+    background:
+        #f8fafc;
+
+    border:
+        1px solid
+        #e2e8f0;
+
+}
+
+
+/* =========================================================
+   14. SCREEN SIDEBAR
+========================================================= */
+
+.screen-sidebar {
+
+    width:
+        68px;
+
+    padding:
+        18px 10px;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    background:
+        #0b3d91;
+
+}
+
+
+.sidebar-logo {
+
+    width:
+        38px;
+
+    height:
+        38px;
+
+    margin-bottom:
+        18px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        10px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.15
+        );
+
+    color:
+        #ffffff;
+
+    font-size:
+        0.75rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.sidebar-item {
+
+    width:
+        40px;
+
+    height:
+        40px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        9px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.7
+        );
+
+    font-size:
+        1rem;
+
+}
+
+
+.sidebar-item.active {
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.15
+        );
+
+    color:
+        #ffffff;
+
+}
+
+
+/* =========================================================
+   15. SCREEN CONTENT
+========================================================= */
+
+.screen-content {
+
+    flex:
+        1;
+
+    padding:
+        28px;
+
+    min-width:
+        0;
+
+}
+
+
+/* =========================================================
+   16. SCREEN HEADING
+========================================================= */
+
+.screen-heading {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        15px;
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.screen-heading small {
+
+    display:
+        block;
+
+    margin-bottom:
+        4px;
+
+    color:
+        var(--primary-light);
+
+    font-size:
+        0.62rem;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        1px;
+
+}
+
+
+.screen-heading h3 {
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        1.25rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.user-circle {
+
+    width:
+        38px;
+
+    height:
+        38px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        #dbeafe;
+
+    color:
+        var(--primary-color);
+
+    font-size:
+        0.75rem;
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================================================
+   17. LAB GRID
+========================================================= */
+
+.lab-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap:
+        14px;
+
+}
+
+
+.lab-box {
+
+    min-height:
+        125px;
+
+    padding:
+        18px;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    justify-content:
+        center;
+
+    gap:
+        4px;
+
+    border:
+        1px solid
+        #e2e8f0;
+
+    border-radius:
+        13px;
+
+    background:
+        #ffffff;
+
+    transition:
+        var(--transition);
+
+}
+
+
+.lab-box:hover {
+
+    transform:
+        translateY(-4px);
+
+    border-color:
+        #bfdbfe;
+
+    box-shadow:
+        var(--shadow-small);
+
+}
+
+
+.lab-box > span {
+
+    margin-bottom:
+        5px;
+
+    font-size:
+        1.35rem;
+
+}
+
+
+.lab-box strong {
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        0.78rem;
+
+    font-weight:
+        700;
+
+}
+
+
+.lab-box small {
+
+    color:
+        var(--success-color);
+
+    font-size:
+        0.68rem;
+
+    font-weight:
+        600;
+
+}
+
+
+/* =========================================================
+   18. HERO ANIMATIONS
+========================================================= */
+
+@keyframes slideUp {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(30px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+@keyframes slideRight {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateX(40px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}

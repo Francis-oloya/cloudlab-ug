@@ -1,0 +1,965 @@
+/* =========================================================
+   CLOUDLAB UG
+   AUTHENTICATION PAGES
+   File: css/auth.css
+========================================================= */
+
+
+/* =========================================================
+   1. AUTH PAGE
+========================================================= */
+
+.auth-page {
+
+    min-height:
+        100vh;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    padding:
+        40px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7fbff 0%,
+            #eef6ff 50%,
+            #ffffff 100%
+        );
+
+}
+
+
+/* =========================================================
+   2. AUTH CONTAINER
+========================================================= */
+
+.auth-container {
+
+    width:
+        100%;
+
+    max-width:
+        1050px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        0.9fr
+        1.1fr;
+
+    overflow:
+        hidden;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        24px;
+
+    background:
+        #ffffff;
+
+    box-shadow:
+        var(--shadow-large);
+
+}
+
+
+/* =========================================================
+   3. AUTH BRAND PANEL
+========================================================= */
+
+.auth-brand {
+
+    position:
+        relative;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    justify-content:
+        center;
+
+    padding:
+        55px;
+
+    overflow:
+        hidden;
+
+    background:
+        var(--primary-color);
+
+    color:
+        #ffffff;
+
+}
+
+
+.auth-brand::before {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    width:
+        350px;
+
+    height:
+        350px;
+
+    top:
+        -180px;
+
+    right:
+        -140px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(
+            56,
+            189,
+            248,
+            0.15
+        );
+
+}
+
+
+.auth-brand::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    width:
+        280px;
+
+    height:
+        280px;
+
+    bottom:
+        -150px;
+
+    left:
+        -120px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.07
+        );
+
+}
+
+
+/* =========================================================
+   4. AUTH LOGO
+========================================================= */
+
+.auth-logo {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    margin-bottom:
+        35px;
+
+    color:
+        #ffffff;
+
+    font-size:
+        1.3rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.auth-logo img {
+
+    width:
+        58px;
+
+    height:
+        58px;
+
+    object-fit:
+        contain;
+
+}
+
+
+/* =========================================================
+   5. BRAND CONTENT
+========================================================= */
+
+.auth-brand h1 {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    max-width:
+        430px;
+
+    margin-bottom:
+        18px;
+
+    color:
+        #ffffff;
+
+    font-size:
+        clamp(
+            2rem,
+            4vw,
+            3.1rem
+        );
+
+    line-height:
+        1.1;
+
+    letter-spacing:
+        -1px;
+
+    font-weight:
+        800;
+
+}
+
+
+.auth-brand h1 span {
+
+    color:
+        #7dd3fc;
+
+}
+
+
+.auth-brand > p {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    max-width:
+        430px;
+
+    color:
+        #dbeafe;
+
+    font-size:
+        0.95rem;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   6. AUTH BENEFITS
+========================================================= */
+
+.auth-benefits {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        14px;
+
+    margin-top:
+        35px;
+
+}
+
+
+.auth-benefits li {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    color:
+        #e0f2fe;
+
+    font-size:
+        0.85rem;
+
+}
+
+
+.auth-benefits li span {
+
+    width:
+        22px;
+
+    height:
+        22px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.12
+        );
+
+    color:
+        #7dd3fc;
+
+    font-size:
+        0.7rem;
+
+}
+
+
+/* =========================================================
+   7. AUTH FORM AREA
+========================================================= */
+
+.auth-form-area {
+
+    padding:
+        55px;
+
+    background:
+        #ffffff;
+
+}
+
+
+.auth-form-header {
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.auth-form-header h2 {
+
+    margin-bottom:
+        8px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        1.8rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.auth-form-header p {
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        0.88rem;
+
+}
+
+
+/* =========================================================
+   8. FORM
+========================================================= */
+
+.auth-form {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        18px;
+
+}
+
+
+/* =========================================================
+   9. FORM GROUP
+========================================================= */
+
+.form-group {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        7px;
+
+}
+
+
+.form-group label {
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        0.82rem;
+
+    font-weight:
+        700;
+
+}
+
+
+.form-group input,
+.form-group select {
+
+    width:
+        100%;
+
+    min-height:
+        48px;
+
+    padding:
+        0 14px;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        var(--radius-small);
+
+    background:
+        #ffffff;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        0.88rem;
+
+    outline:
+        none;
+
+    transition:
+        var(--transition);
+
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+
+    border-color:
+        var(--primary-light);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(
+            37,
+            99,
+            235,
+            0.1
+        );
+
+}
+
+
+/* =========================================================
+   10. PASSWORD ROW
+========================================================= */
+
+.password-row {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        15px;
+
+}
+
+
+.password-row a {
+
+    color:
+        var(--primary-light);
+
+    font-size:
+        0.76rem;
+
+    font-weight:
+        600;
+
+}
+
+
+.password-row a:hover {
+
+    text-decoration:
+        underline;
+
+}
+
+
+/* =========================================================
+   11. CHECKBOX
+========================================================= */
+
+.checkbox-group {
+
+    display:
+        flex;
+
+    align-items:
+        flex-start;
+
+    gap:
+        9px;
+
+}
+
+
+.checkbox-group input {
+
+    width:
+        16px;
+
+    height:
+        16px;
+
+    margin-top:
+        2px;
+
+    accent-color:
+        var(--primary-color);
+
+}
+
+
+.checkbox-group label {
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        0.76rem;
+
+    line-height:
+        1.5;
+
+}
+
+
+/* =========================================================
+   12. AUTH SUBMIT BUTTON
+========================================================= */
+
+.auth-submit {
+
+    width:
+        100%;
+
+    min-height:
+        50px;
+
+    border:
+        none;
+
+    border-radius:
+        var(--radius-small);
+
+    background:
+        var(--primary-color);
+
+    color:
+        #ffffff;
+
+    font-size:
+        0.9rem;
+
+    font-weight:
+        700;
+
+    cursor:
+        pointer;
+
+    transition:
+        var(--transition);
+
+}
+
+
+.auth-submit:hover {
+
+    background:
+        var(--primary-dark);
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(
+            11,
+            61,
+            145,
+            0.2
+        );
+
+}
+
+
+/* =========================================================
+   13. AUTH FOOTER
+========================================================= */
+
+.auth-footer {
+
+    margin-top:
+        25px;
+
+    text-align:
+        center;
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        0.82rem;
+
+}
+
+
+.auth-footer a {
+
+    color:
+        var(--primary-light);
+
+    font-weight:
+        700;
+
+}
+
+
+.auth-footer a:hover {
+
+    text-decoration:
+        underline;
+
+}
+
+
+/* =========================================================
+   14. ERROR / SUCCESS MESSAGE
+========================================================= */
+
+.form-message {
+
+    display:
+        none;
+
+    padding:
+        12px 14px;
+
+    border-radius:
+        var(--radius-small);
+
+    font-size:
+        0.8rem;
+
+    line-height:
+        1.5;
+
+}
+
+
+.form-message.error {
+
+    display:
+        block;
+
+    background:
+        #fef2f2;
+
+    color:
+        #b91c1c;
+
+    border:
+        1px solid
+        #fecaca;
+
+}
+
+
+.form-message.success {
+
+    display:
+        block;
+
+    background:
+        #f0fdf4;
+
+    color:
+        #15803d;
+
+    border:
+        1px solid
+        #bbf7d0;
+
+}
+
+
+/* =========================================================
+   15. RESPONSIVE AUTH
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .auth-container {
+
+        grid-template-columns:
+            1fr;
+
+        max-width:
+            600px;
+
+    }
+
+
+    .auth-brand {
+
+        padding:
+            40px;
+
+    }
+
+
+    .auth-brand h1 {
+
+        max-width:
+            550px;
+
+        font-size:
+            2.2rem;
+
+    }
+
+
+    .auth-brand > p {
+
+        max-width:
+            550px;
+
+    }
+
+
+    .auth-benefits {
+
+        display:
+            grid;
+
+        grid-template-columns:
+            repeat(
+                2,
+                1fr
+            );
+
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .auth-page {
+
+        padding:
+            20px 14px;
+
+    }
+
+
+    .auth-brand {
+
+        padding:
+            30px 25px;
+
+    }
+
+
+    .auth-form-area {
+
+        padding:
+            30px 25px;
+
+    }
+
+
+    .auth-logo {
+
+        margin-bottom:
+            25px;
+
+    }
+
+
+    .auth-logo img {
+
+        width:
+            50px;
+
+        height:
+            50px;
+
+    }
+
+
+    .auth-brand h1 {
+
+        font-size:
+            1.9rem;
+
+    }
+
+
+    .auth-benefits {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+/* =========================================================
+   PASSWORD SHOW / HIDE
+========================================================= */
+
+.password-input-wrapper {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+.password-input-wrapper input {
+
+    padding-right: 65px;
+
+}
+
+
+.password-toggle {
+
+    position: absolute;
+
+    top: 50%;
+
+    right: 12px;
+
+    transform: translateY(-50%);
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--primary-light);
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    padding: 5px;
+
+}
+
+
+.password-toggle:hover {
+
+    color: var(--primary-dark);
+
+}

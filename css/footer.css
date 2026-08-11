@@ -1,0 +1,246 @@
+/* =========================================================
+   CLOUDLAB UG
+   FOOTER
+   File: css/footer.css
+========================================================= */
+
+
+/* =========================================================
+   1. FOOTER
+========================================================= */
+
+.site-footer {
+
+    background:
+        #06152b;
+
+    color:
+        #ffffff;
+
+}
+
+
+/* =========================================================
+   2. FOOTER CONTAINER
+========================================================= */
+
+.footer-container {
+
+    width:
+        100%;
+
+    max-width:
+        var(--container-width);
+
+    margin:
+        0 auto;
+
+    padding:
+        75px 24px 55px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1.7fr
+        1fr
+        1fr
+        1fr;
+
+    gap:
+        55px;
+
+}
+
+
+/* =========================================================
+   3. FOOTER BRAND
+========================================================= */
+
+.footer-brand {
+
+    max-width:
+        360px;
+
+}
+
+
+.footer-brand .logo {
+
+    margin-bottom:
+        18px;
+
+    color:
+        #ffffff;
+
+}
+
+
+.footer-brand .logo img {
+
+    width:
+        58px;
+
+    height:
+        58px;
+
+    object-fit:
+        contain;
+
+}
+
+
+.footer-brand p {
+
+    max-width:
+        320px;
+
+    color:
+        #94a3b8;
+
+    font-size:
+        0.88rem;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   4. FOOTER COLUMNS
+========================================================= */
+
+.footer-column {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        flex-start;
+
+    gap:
+        12px;
+
+}
+
+
+.footer-column h4 {
+
+    margin-bottom:
+        8px;
+
+    color:
+        #ffffff;
+
+    font-size:
+        0.9rem;
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================================================
+   5. FOOTER LINKS
+========================================================= */
+
+.footer-column a {
+
+    color:
+        #94a3b8;
+
+    font-size:
+        0.84rem;
+
+    transition:
+        var(--transition);
+
+}
+
+
+.footer-column a:hover {
+
+    color:
+        #38bdf8;
+
+    transform:
+        translateX(3px);
+
+}
+
+
+/* =========================================================
+   6. FOOTER BOTTOM
+========================================================= */
+
+.footer-bottom {
+
+    width:
+        100%;
+
+    max-width:
+        var(--container-width);
+
+    margin:
+        0 auto;
+
+    padding:
+        20px 24px;
+
+    border-top:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+
+    text-align:
+        center;
+
+}
+
+
+.footer-bottom p {
+
+    color:
+        #64748b;
+
+    font-size:
+        0.78rem;
+
+}
+
+
+/* =========================================================
+   7. FOOTER LOGO TEXT
+========================================================= */
+
+.site-footer .logo span {
+
+    color:
+        #ffffff;
+
+}
+
+
+/* =========================================================
+   8. FOOTER LINK ACCESSIBILITY
+========================================================= */
+
+.site-footer a:focus-visible {
+
+    outline:
+        2px solid
+        #38bdf8;
+
+    outline-offset:
+        4px;
+
+}

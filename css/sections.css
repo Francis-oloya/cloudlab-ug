@@ -1,0 +1,1097 @@
+/* =========================================================
+   CLOUDLAB UG
+   GENERAL PAGE SECTIONS
+   File: css/sections.css
+========================================================= */
+
+
+/* =========================================================
+   1. FEATURES SECTION
+========================================================= */
+
+.features {
+
+    padding:
+        110px 0;
+
+    background:
+        #ffffff;
+
+}
+
+
+/* =========================================================
+   2. FEATURE GRID
+========================================================= */
+
+.feature-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            4,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap:
+        22px;
+
+}
+
+
+/* =========================================================
+   3. FEATURE CARD
+========================================================= */
+
+.feature-card {
+
+    padding:
+        30px 25px;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        var(--radius-medium);
+
+    background:
+        #ffffff;
+
+    box-shadow:
+        var(--shadow-small);
+
+    transition:
+        var(--transition);
+
+}
+
+
+.feature-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    border-color:
+        #bfdbfe;
+
+    box-shadow:
+        var(--shadow-medium);
+
+}
+
+
+/* =========================================================
+   4. FEATURE ICON
+========================================================= */
+
+.feature-icon {
+
+    width:
+        56px;
+
+    height:
+        56px;
+
+    margin-bottom:
+        22px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        14px;
+
+    background:
+        #eff6ff;
+
+    font-size:
+        1.5rem;
+
+}
+
+
+/* =========================================================
+   5. FEATURE CARD TEXT
+========================================================= */
+
+.feature-card h3 {
+
+    margin-bottom:
+        10px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        1.05rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.feature-card p {
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        0.88rem;
+
+    line-height:
+        1.75;
+
+}
+
+
+/* =========================================================
+   6. HOW IT WORKS
+========================================================= */
+
+.how-it-works {
+
+    padding:
+        110px 0;
+
+    background:
+        var(--background-light);
+
+}
+
+
+/* =========================================================
+   7. STEPS GRID
+========================================================= */
+
+.steps-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap:
+        30px;
+
+}
+
+
+/* =========================================================
+   8. STEP CARD
+========================================================= */
+
+.step-card {
+
+    position:
+        relative;
+
+    padding:
+        35px 30px;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        var(--radius-medium);
+
+    background:
+        #ffffff;
+
+    box-shadow:
+        var(--shadow-small);
+
+    transition:
+        var(--transition);
+
+}
+
+
+.step-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        var(--shadow-medium);
+
+}
+
+
+/* =========================================================
+   9. STEP NUMBER
+========================================================= */
+
+.step-number {
+
+    width:
+        52px;
+
+    height:
+        52px;
+
+    margin-bottom:
+        24px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        12px;
+
+    background:
+        var(--primary-color);
+
+    color:
+        #ffffff;
+
+    font-size:
+        0.85rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.step-card h3 {
+
+    margin-bottom:
+        10px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        1.1rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.step-card p {
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        0.9rem;
+
+    line-height:
+        1.75;
+
+}
+
+
+/* =========================================================
+   10. INSTITUTION / SCHOOLS SECTION
+========================================================= */
+
+.schools {
+
+    padding:
+        120px 0;
+
+    background:
+        #ffffff;
+
+}
+
+
+/* =========================================================
+   11. SCHOOL CONTENT
+========================================================= */
+
+.school-content {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        minmax(
+            0,
+            1fr
+        )
+        minmax(
+            0,
+            0.9fr
+        );
+
+    align-items:
+        center;
+
+    gap:
+        80px;
+
+}
+
+
+.school-text {
+
+    max-width:
+        570px;
+
+}
+
+
+.school-text h2 {
+
+    margin-bottom:
+        20px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        clamp(
+            2rem,
+            4vw,
+            3rem
+        );
+
+    line-height:
+        1.15;
+
+    letter-spacing:
+        -1px;
+
+    font-weight:
+        800;
+
+}
+
+
+.school-text h2 span {
+
+    color:
+        var(--primary-light);
+
+}
+
+
+.school-text > p {
+
+    margin-bottom:
+        28px;
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        1rem;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   12. BENEFIT LIST
+========================================================= */
+
+.benefit-list {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        13px;
+
+    margin-bottom:
+        32px;
+
+}
+
+
+.benefit-list li {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        0.9rem;
+
+    font-weight:
+        600;
+
+}
+
+
+.benefit-list li span {
+
+    width:
+        24px;
+
+    height:
+        24px;
+
+    flex-shrink:
+        0;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        #dcfce7;
+
+    color:
+        var(--success-color);
+
+    font-size:
+        0.72rem;
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================================================
+   13. SCHOOL VISUAL
+========================================================= */
+
+.school-visual {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+}
+
+
+.school-dashboard {
+
+    width:
+        100%;
+
+    max-width:
+        500px;
+
+    padding:
+        25px;
+
+    border:
+        1px solid
+        #dbeafe;
+
+    border-radius:
+        var(--radius-large);
+
+    background:
+        linear-gradient(
+            145deg,
+            #f8fbff,
+            #eef6ff
+        );
+
+    box-shadow:
+        var(--shadow-large);
+
+}
+
+
+/* =========================================================
+   14. DASHBOARD TOP
+========================================================= */
+
+.dashboard-top {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        15px;
+
+    margin-bottom:
+        25px;
+
+    padding-bottom:
+        18px;
+
+    border-bottom:
+        1px solid
+        #dbeafe;
+
+}
+
+
+.dashboard-top strong {
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        0.95rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.dashboard-top span {
+
+    color:
+        var(--primary-light);
+
+    font-size:
+        0.7rem;
+
+    font-weight:
+        700;
+
+}
+
+
+/* =========================================================
+   15. DASHBOARD STAT GRID
+========================================================= */
+
+.dashboard-stat-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap:
+        15px;
+
+}
+
+
+.dashboard-stat {
+
+    padding:
+        20px;
+
+    border:
+        1px solid
+        #e2e8f0;
+
+    border-radius:
+        13px;
+
+    background:
+        #ffffff;
+
+}
+
+
+.dashboard-stat span {
+
+    display:
+        block;
+
+    margin-bottom:
+        7px;
+
+    color:
+        var(--text-light);
+
+    font-size:
+        0.72rem;
+
+    font-weight:
+        600;
+
+}
+
+
+.dashboard-stat strong {
+
+    color:
+        var(--primary-color);
+
+    font-size:
+        1.5rem;
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================================================
+   16. INDIVIDUAL ACCESS SECTION
+========================================================= */
+
+.individual-access {
+
+    padding:
+        110px 0;
+
+    background:
+        var(--background-light);
+
+}
+
+
+/* =========================================================
+   17. ACCESS GRID
+========================================================= */
+
+.access-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(
+                0,
+                1fr
+            )
+        );
+
+    gap:
+        24px;
+
+}
+
+
+/* =========================================================
+   18. ACCESS CARD
+========================================================= */
+
+.access-card {
+
+    padding:
+        35px 30px;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        var(--radius-medium);
+
+    background:
+        #ffffff;
+
+    text-align:
+        center;
+
+    box-shadow:
+        var(--shadow-small);
+
+    transition:
+        var(--transition);
+
+}
+
+
+.access-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    border-color:
+        #bfdbfe;
+
+    box-shadow:
+        var(--shadow-medium);
+
+}
+
+
+/* =========================================================
+   19. ACCESS ICON
+========================================================= */
+
+.access-icon {
+
+    width:
+        64px;
+
+    height:
+        64px;
+
+    margin:
+        0 auto 22px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        16px;
+
+    background:
+        #eff6ff;
+
+    font-size:
+        1.6rem;
+
+}
+
+
+.access-card h3 {
+
+    margin-bottom:
+        10px;
+
+    color:
+        var(--text-dark);
+
+    font-size:
+        1.1rem;
+
+    font-weight:
+        800;
+
+}
+
+
+.access-card p {
+
+    color:
+        var(--text-medium);
+
+    font-size:
+        0.88rem;
+
+    line-height:
+        1.75;
+
+}
+
+
+/* =========================================================
+   20. CALL TO ACTION
+========================================================= */
+
+.cta {
+
+    padding:
+        100px 0;
+
+    background:
+        var(--background-dark);
+
+    overflow:
+        hidden;
+
+}
+
+
+.cta::before {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    width:
+        450px;
+
+    height:
+        450px;
+
+    top:
+        -260px;
+
+    right:
+        -100px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(
+            37,
+            99,
+            235,
+            0.25
+        );
+
+}
+
+
+.cta::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    width:
+        350px;
+
+    height:
+        350px;
+
+    bottom:
+        -250px;
+
+    left:
+        -100px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(
+            56,
+            189,
+            248,
+            0.12
+        );
+
+}
+
+
+/* =========================================================
+   21. CTA CONTENT
+========================================================= */
+
+.cta-content {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    max-width:
+        750px;
+
+    margin:
+        0 auto;
+
+    text-align:
+        center;
+
+}
+
+
+.cta .section-label {
+
+    color:
+        #7dd3fc;
+
+}
+
+
+.cta h2 {
+
+    margin-bottom:
+        20px;
+
+    color:
+        #ffffff;
+
+    font-size:
+        clamp(
+            2.2rem,
+            5vw,
+            3.5rem
+        );
+
+    line-height:
+        1.1;
+
+    letter-spacing:
+        -1.5px;
+
+    font-weight:
+        800;
+
+}
+
+
+.cta h2 span {
+
+    color:
+        #38bdf8;
+
+}
+
+
+.cta p {
+
+    max-width:
+        600px;
+
+    margin:
+        0 auto 30px;
+
+    color:
+        #cbd5e1;
+
+    font-size:
+        1rem;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   22. CTA BUTTONS
+========================================================= */
+
+.cta-buttons {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        14px;
+
+    flex-wrap:
+        wrap;
+
+}
+
+
+.cta .primary-btn {
+
+    background:
+        #ffffff;
+
+    color:
+        var(--primary-color);
+
+    box-shadow:
+        none;
+
+}
+
+
+.cta .primary-btn:hover {
+
+    background:
+        #e0f2fe;
+
+}
+
+
+.cta .secondary-btn {
+
+    border-color:
+        rgba(
+            255,
+            255,
+            255,
+            0.25
+        );
+
+    background:
+        transparent;
+
+    color:
+        #ffffff;
+
+}
+
+
+.cta .secondary-btn:hover {
+
+    border-color:
+        #ffffff;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+
+}
+
+
+/* =========================================================
+   23. GENERAL BUTTON SPACING
+========================================================= */
+
+.school-text .primary-btn {
+
+    margin-top:
+        2px;
+
+}
